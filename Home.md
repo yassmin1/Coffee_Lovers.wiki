@@ -1,1 +1,2 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.etsy.com%2Flisting%2F386457622%2Fcoffee-lover-hand-drawn-digital-clipart&psig=AOvVaw1WnLnC72B2NUTbmGEHqCCU&ust=1668793104760000&source=images&cd=vfe&ved=0CA8QjRxqFwoTCKiq1PTgtfsCFQAAAAAdAAAAABAG)Welcome to the Coffee_Lovers wiki!
+
+![coffee lovers](https://user-images.githubusercontent.com/38767315/202518746-279f4e27-eb84-43e0-9c3f-ee4751b7c82e.jpg)
